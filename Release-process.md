@@ -3,7 +3,6 @@
     export FROM=0.0.9
     export TO=0.1.0
     export NEW=0.1.1
-
     sed -i s/$FROM/$TO/g README.rst
 
 * Add date to CHANGELOG.
@@ -19,7 +18,7 @@
     scripts/update-version.sh $TO-SNAPSHOT $TO
     git grep -n $TO-SNAPSHOT # $FROM etc
 
-* Edit `project/build/Project.scala` -- switch `publishTo` line to releases at ScalaTools
+Edit `project/build/Project.scala` -- switch `publishTo` line to releases at ScalaTools
 
     git commit -a -m "Update versions for $TO release"
     
