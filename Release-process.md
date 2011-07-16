@@ -1,4 +1,4 @@
-1. Prepare trunk
+# Prepare trunk
 
     export FROM=0.0.9
     export TO=0.1.0
@@ -11,7 +11,7 @@
 * Check tests locally; also check Maven plugin compiles
 * Any new build versions to add to sbt?
 
-2. Branch
+# Branch
 
     git add .
     git commit -a -m "Preparing for $TO release"
@@ -23,7 +23,7 @@
 
     git commit -a -m "Update versions for $TO release"
     
-3. Publish to Scala tools.
+# Publish to Scala tools.
 
     sbt
     > +test    
@@ -32,7 +32,7 @@
 
 Check at http://scala-tools.org/repo-releases/org/scalariform/scalariform_2.8.0/
 
-4. Publish to posterous: 
+# Publish to posterous
 
     > project scalariform
     > preview-notes
@@ -41,15 +41,15 @@ Check at http://scala-tools.org/repo-releases/org/scalariform/scalariform_2.8.0/
 
 Check https://github.com/softprops/posterous-sbt
 
-5. Publish maven plugin
+# Publish maven plugin
 
     cd scalariform.maven-plugin
     mvn deploy
 
-6. Push new branch to Github
+# Push new branch to Github
 
 
-7. Update master
+# Update master
 
     git co master
     scripts/update-version.sh $TO-SNAPSHOT $NEW-SNAPSHOT
