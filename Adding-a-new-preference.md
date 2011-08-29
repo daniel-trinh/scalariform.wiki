@@ -1,5 +1,7 @@
 # Adding a new preference
-## Edit `PreferenceDescriptor.scala` to add new preference descriptor:
+## Add new preference descriptor
+
+Edit `PreferenceDescriptor.scala`:
 
     case object PlaceScaladocAsterisksBeneathSecondAsterisk extends BooleanPreferenceDescriptor {
       val key = "placeScaladocAsterisksBeneathSecondAsterisk"
@@ -7,6 +9,10 @@
       val defaultValue = false
     }
 
-Also add to AllPreferences list in same file.
+Also add to `AllPreferences` list in same file.
 
-## 
+## Add to Maven plug-in
+`MojoFormatter.scala` and `ScalariformMojo.java`
+
+## Update Eclipse
+After pushing to master and nightly has been built, can change `FormatterPreferencePage.scala` to add preference to appropriate tab.
