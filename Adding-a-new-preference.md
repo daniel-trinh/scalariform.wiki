@@ -11,8 +11,15 @@ Edit `PreferenceDescriptor.scala`:
 
 Also add to `AllPreferences` list in same file.
 
+## Add to README.rst
+
 ## Add to Maven plug-in
 `MojoFormatter.scala` and `ScalariformMojo.java`
 
 ## Update Eclipse
 After pushing to master and nightly has been built, can change `FormatterPreferencePage.scala` to add preference to appropriate tab.
+
+## Update ENSIME
+After publishing new Scalariform version, update `etc/manual.ltx` and `src/main/scala/org/ensime/config/ProjectConfig.scala` with new prefs
+
+
