@@ -13,6 +13,10 @@ Also add to `AllPreferences` list in same file.
 
 ## Add to README.rst
 
+* Add block about the preference
+* Add to table for Scala style guide
+* Add to command-line args
+
 ## Add to Maven plug-in
 `MojoFormatter.scala` and `ScalariformMojo.java`
 
