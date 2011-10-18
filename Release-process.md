@@ -45,6 +45,8 @@ Check https://github.com/softprops/posterous-sbt
 
     cd scalariform.maven-plugin
     mvn deploy
+  
+Check http://nexus.scala-tools.org/content/repositories/releases/org/scalariform/scalariform-maven-plugin/0.1.1/
 
 ## Push new branch to Github
 
