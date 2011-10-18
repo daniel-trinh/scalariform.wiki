@@ -33,9 +33,9 @@ Check at http://scala-tools.org/repo-releases/org/scalariform/scalariform_2.8.0/
 ## Publish to posterous
 
     > project scalariform
-    > preview-notes
-    > check-posterous
-    > publish-notes
+    > posterous:preview
+    > posterous:check
+    > posterous:publish
 
 Check https://github.com/softprops/posterous-sbt
 
