@@ -19,8 +19,6 @@
     scripts/update-version.sh $TO-SNAPSHOT $TO
     git grep -n $TO-SNAPSHOT # $FROM etc
 
-Edit `project/build/Project.scala` -- switch `publishTo` line to releases at ScalaTools
-
     git commit -a -m "Update versions for $TO release"
     
 ## Publish to Scala tools.
