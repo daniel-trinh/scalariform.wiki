@@ -9,7 +9,7 @@
 * Add date to CHANGELOG.
 * Create `scalariform/notes/$TO.markdown`, check at http://www.ctrlshift.net/project/markdowneditor/
 * Check tests locally; also check Maven plugin compiles
-* Any new build versions to add to sbt?
+* Any new build versions to add to sbt
 
 ## Branch
 
@@ -23,12 +23,14 @@
     
 ## Publish to Scala tools.
 
+(May need to up -XX:ReservedCodeCacheSize=)
+
     sbt
     > +test    
     > project scalariform
     > +publish
 
-Check at http://scala-tools.org/repo-releases/org/scalariform/scalariform_2.8.0/
+Check at http://scala-tools.org/repo-releases/org/scalariform/scalariform_2.8.0/ etc
 
 ## Publish to posterous
 
@@ -46,6 +48,7 @@ Check https://github.com/softprops/posterous-sbt
 
 ## Push new branch to Github
 
+    git push -u origin $TO
 
 ## Update master
 
