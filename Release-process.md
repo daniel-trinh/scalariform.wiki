@@ -7,7 +7,7 @@
     sed -i s/$FROM/$TO/g README.rst
 
 * Add date to CHANGELOG.
-* Create `scalariform/notes/$TO.markdown`, check at at http://wmd-editor.com/demo
+* Create `scalariform/notes/$TO.markdown`, check at http://www.ctrlshift.net/project/markdowneditor/
 * Check tests locally; also check Maven plugin compiles
 * Any new build versions to add to sbt?
 
