@@ -1,0 +1,357 @@
+
+
+alignParameters
+~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+Align class/function parameters in the same column. For example, if ``false``, then::
+
+  class Person(name: String,
+    age: Int,
+    birthdate: Date,
+    astrologicalSign: String,
+    shoeSize: Int,
+    favoriteColor: java.awt.Color)
+
+If ``true``, then::
+
+  class Person(name: String,
+               age: Int,
+               birthdate: Date,
+               astrologicalSign: String,
+               shoeSize: Int,
+               favoriteColor: java.awt.Color)
+
+This option is disabled if ``indentWithTabs`` is ``true``.
+
+alignSingleLineCaseStatements
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+Align the arrows of consecutive single-line case statements. For example, if ``true``, then::
+
+  a match {
+    case b => 1
+    case ccc => 2
+    case dd => 3
+  }
+
+Is reformatted as::
+
+  a match {
+    case b   => 1
+    case ccc => 2
+    case dd  => 3
+  }
+
+This option is disabled if ``indentWithTabs`` is ``true``.
+
+alignSingleLineCaseStatements.maxArrowIndent
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Default: ``40``
+
+When ``alignSingleLineCaseStatements`` is ``true``, this is a limit on
+the number of spaces that can be inserted before an arrow to align it
+with other case statements. This can be used to avoid very large gaps,
+e.g.::
+
+  a match {
+    case Some(wibble, wobble) if wibble + wibble > wobble * wibble => 1
+    case ccc                                                       => 2
+  }
+
+compactControlReadability
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+When ``compactControlReadability`` is ``true``, ``if``/``else`` and
+``try``/``catch``/``finally`` control structures will be formatted
+using `Compact Control Readability`_ style:
+
+.. _Compact Control Readability: http://en.wikipedia.org/wiki/Indent_style#Compact_Control_Readability_style
+
+  if (x == y) {
+    foo()
+  }
+  else if (y == z) {
+    bar()
+  }
+  else {
+    baz()
+  }
+
+  try {
+    foo()
+  } 
+  catch {
+    case _ => bar()
+  }
+  finally {
+    baz()
+  }
+
+compactStringConcatenation
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+Omit spaces when formatting a '+' operator on String literals. For example, If ``false``, then::
+
+  "Hello " + name + "!"
+
+If ``true``, then::
+
+  "Hello "+name+"!"
+
+The Scala Style Guide recommends_ that operators, "should `always` be
+invoked using infix notation with spaces separated the target".
+
+.. _recommends: http://davetron5000.github.com/scala-style/method_invocation/operators.html
+
+doubleIndentClassDeclaration
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+With this set to ``true``, class (and trait / object) declarations
+will be formatted as recommended by the `Scala Style Guide`_. That is,
+if the declaration section spans multiple lines, it will be formatted
+so that either the parameter section or the inheritance section is
+doubly indented. This provides a visual distinction from the members
+of the class. For example::
+
+  class Person(
+    name: String,
+    age: Int,
+    birthdate: Date,
+    astrologicalSign: String,
+    shoeSize: Int,
+    favoriteColor: java.awt.Color)
+      extends Entity
+      with Logging
+      with Identifiable
+      with Serializable {
+    def firstMethod = ...
+  }
+
+Or::
+
+  class Person(
+      name: String,
+      age: Int,
+      birthdate: Date,
+      astrologicalSign: String,
+      shoeSize: Int,
+      favoriteColor: java.awt.Color) {
+    def firstMethod = ...
+  }
+
+formatXml
+~~~~~~~~~
+
+Default: ``true``
+
+Format embedded XML literals; if ``false`` they will be left untouched.
+
+indentLocalDefs
+~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+If ``true``, indent local methods an extra level, with the intention of distinguishing them from other statements. For example,::
+
+  class A {
+    def find(...) = {
+      val x = ...
+        def find0() = {
+          ...
+        }
+      find0(...)
+    }
+  }
+
+
+indentPackageBlocks
+~~~~~~~~~~~~~~~~~~~
+
+Default: ``true``
+
+Whether to indent package blocks. For example, if ``true``::
+
+  package foo {
+    package bar {
+      class Baz
+    }
+  }
+
+Else if ``false``::
+
+  package foo {
+  package bar {
+  class Baz
+  }
+  }
+
+indentSpaces
+~~~~~~~~~~~~
+
+Default: ``2``
+
+The number of spaces to use for each level of indentation. 
+
+This option is ignored if ``indentWithTabs`` is ``true``.
+
+indentWithTabs
+~~~~~~~~~~~~~~
+
+Default: ``false``
+
+Use a tab for each level of indentation. When set to ``true``, this
+ignores any setting given for ``indentSpaces``. In addition, for the
+moment, ``alignSingleLineCaseStatements`` and ``alignParameters``
+options are not supported when indenting with tabs, and XML
+indentation is handled differently.
+
+multilineScaladocCommentsStartOnFirstLine
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+If ``true``, start a multi-line Scaladoc comment body on same line as the opening comment delimiter::
+
+  /** This method applies f to each 
+   *  element of the given list.
+   */
+
+If ``false``, start the comment body on a separate line below the opening delimiter::
+
+  /** 
+   * This method applies f to each 
+   * element of the given list.
+   */
+
+preserveDanglingCloseParenthesis
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+If ``true``, it will keep a newline before a close parenthesis ')' in an
+argument expression. For example::
+
+  val book = Book(
+    name = "Name",
+    author = "Author",
+    rating = 5
+  )
+
+If ``false``, the parenthesis will be joined to the end of the argument list::
+
+  val book = Book(
+    name = "Name",
+    author = "Author",
+    rating = 5)
+
+placeScaladocAsterisksBeneathSecondAsterisk
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+If ``true``, Scaladoc asterisks will be placed beneath the second asterisk::
+
+  /** Wibble
+    * wobble 
+    */
+  class A
+
+Otherwise, if ``false``, beneath the first asterisk::
+
+  /** Wibble
+   *  wobble 
+   */
+  class A
+
+preserveSpaceBeforeArguments
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+If ``true``, the formatter will keep an existing space before a parenthesis argument. For example::
+
+  stack.pop() should equal (2)
+
+Otherwise, if ``false``, spaces before arguments will always be removed.
+
+rewriteArrowSymbols
+~~~~~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+Replace arrow tokens with their unicode equivalents: ``=>`` with ``⇒``, and ``<-`` with ``←``. For example::
+
+  for (n <- 1 to 10) n % 2 match {
+    case 0 => println("even")
+    case 1 => println("odd")
+  }
+
+is formatted as::
+
+  for (n ← 1 to 10) n % 2 match {
+    case 0 ⇒ println("even")
+    case 1 ⇒ println("odd")
+  }
+
+spaceBeforeColon
+~~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+Whether to ensure a space before colon. For example, If ``false``, then::
+
+  def add(a: Int, b: Int): Int = a + b
+
+If ``true``, then::
+
+  def add(a : Int, b : Int) : Int = a + b
+
+spaceInsideBrackets
+~~~~~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+Whether to use a space inside type brackets. For example, if ``true``, then::
+
+  Array[ String ]
+
+If ``false``, then::
+
+  Array[String]
+
+spaceInsideParentheses
+~~~~~~~~~~~~~~~~~~~~~~
+
+Default: ``false``
+
+Whether to use a space inside non-empty parentheses. For example, if ``true``, then::
+
+  def main( args : Array[String] )
+
+If ``false``, then::
+
+  def main(args : Array[String])
+
+spacesWithinPatternBinders
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Default: ``true``
+
+Whether to add a space around the @ token in pattern binders. For example, if ``true``,::
+
+  case elem @ Multi(values @ _*) =>
+
+If ``false``,::
+
+  case elem@Multi(values@_*) =>
