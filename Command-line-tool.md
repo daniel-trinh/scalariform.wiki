@@ -1,4 +1,4 @@
-Scalariform can be used from a stand-alone command line utility.
+Scalariform can be used as a stand-alone command line utility.
 
     Usage: scalariform [options] [files...]
     
