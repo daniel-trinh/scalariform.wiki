@@ -1,4 +1,4 @@
-# alignParameters
+## alignParameters
 
 Default: `false`
 
