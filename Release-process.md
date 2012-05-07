@@ -1,9 +1,9 @@
 # Release process script
 ## Prepare trunk
 
-    export FROM=0.0.9
-    export TO=0.1.0
-    export NEW=0.1.1
+    export FROM=0.1.1
+    export TO=0.1.2
+    export NEW=0.1.3
     sed -i s/$FROM/$TO/g README.rst
 
 * Add date to CHANGELOG.
