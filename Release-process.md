@@ -30,7 +30,7 @@
     > project scalariform
     > +publish
 
-Check at http://scala-tools.org/repo-releases/org/scalariform/scalariform_2.8.0/ etc
+Check at https://oss.sonatype.org/content/groups/public/org/scalariform/
 
 ## Publish to posterous
 
