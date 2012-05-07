@@ -64,6 +64,8 @@ Then upload to:
 
 ## Publish maven plugin
 
+Update to use latest version of Scalariform. Then,
+
     cd scalariform-maven-plugin
     mvn release:clean
     mvn release:prepare
