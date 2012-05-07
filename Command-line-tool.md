@@ -10,7 +10,29 @@ Or you place it in your $PATH and invoke it directly:
 
     chmod u+x scalariform.jar
     scalariform --help
+
+## Examples
+
+Format a single file in place:
+
+    scalariform Foo.scala
+
+Format all .scala files in a directory:
+
+    scalariform --recurse src/main/scala
+
+Use Scalariform as a filter:
     
+    cat Foo.scala | scalariform --stdin
+
+Use preferences from a properties file:
+
+    scalariform --preferenceFile=formatterPreferences.properties Foo.scala
+
+Boolean preferences can be set to true with +preference, or to false with -preference; other preferences take an argument:
+
+    scalariform +spaceBeforeColon -alignParameters -indentSpaces=2 Foo.scala
+
 ## Option summary
 
     Usage: scalariform [options] [files...]
@@ -21,12 +43,12 @@ Or you place it in your $PATH and invoke it directly:
       --forceOutput, -f                    If using --stdout, print the source unchanged if it cannot be parsed correctly.
       --help, -h                           Show help
       --preferenceFile=<path>, -p=<path>   Read preferences from a properties file
+      --quiet, -q                          Work quietly
       --recurse, -r                        If any given file is a directory, recurse beneath it and collect all .scala files for processing
       --scalaVersion=<v>, -s=<v>           Assume the source is written against the given version of Scala (e.g. 2.9.2). Default is runtime version (currently 2.9.2).
       --stdin                              Read Scala source from standard input
       --stdout                             Write the formatted output to standard output
       --test, -t                           Check the input(s) to see if they are correctly formatted, return a non-zero error code if not.
-      --verbose, -v                        Verbose output
       --version                            Show Scalariform version
     
     Preferences:
@@ -53,6 +75,5 @@ Or you place it in your $PATH and invoke it directly:
     
     Examples:
      scalariform +spaceBeforeColon -alignParameters -indentSpaces=2 foo.scala
-     find . -name '*.scala' | xargs scalariform +rewriteArrowSymbols --verbose --test
-     echo 'class A ( n  :Int )' | scalariform --stdin --stdout
-    
+     scalariform +rewriteArrowSymbols --test --recurse .
+     echo 'class A ( n  :Int )' | scalariform --stdin
