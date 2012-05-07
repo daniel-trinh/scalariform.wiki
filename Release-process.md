@@ -17,12 +17,12 @@ Edit ~/.m2/settings.xml:
     <server>
       <id>sonatype-nexus-snapshots</id>
       <username>mattrussell</username>
-      <password>hlhlhl5</password>
+      <password>XXXXXXX</password>
     </server>
     <server>
       <id>sonatype-nexus-staging</id>
       <username>mattrussell</username>
-      <password>hlhlhl5</password>
+      <password>XXXXXXXXX</password>
     </server>
 
 Also GPG stuff.
