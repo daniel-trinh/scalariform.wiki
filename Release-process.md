@@ -43,6 +43,14 @@ Close and then release at: https://oss.sonatype.org/index.html#stagingRepositori
 
 Check https://github.com/softprops/posterous-sbt
 
+## Build and upload CLI tool
+
+  one-jar
+
+Then upload to:
+
+  https://github.com/mdr/scalariform/downloads
+
 ## Publish maven plugin
 
     cd scalariform.maven-plugin
