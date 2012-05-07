@@ -32,6 +32,8 @@
 
 Check at https://oss.sonatype.org/content/groups/public/org/scalariform/
 
+Close and then release at: https://oss.sonatype.org/index.html#stagingRepositories
+
 ## Publish to posterous
 
     > project scalariform
