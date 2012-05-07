@@ -21,7 +21,7 @@
 
     git commit -a -m "Update versions for $TO release"
     
-## Publish to Scala tools.
+## Publish to Sonatype staging
 
 (May need to up -XX:ReservedCodeCacheSize=)
 
