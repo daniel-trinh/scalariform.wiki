@@ -12,6 +12,21 @@ Edit ~/.sbt/sonatype.sbt:
                                "mattrussell",
                                "XXXXXXXX")
 
+Edit ~/.m2/settings.xml:
+
+    <server>
+      <id>sonatype-nexus-snapshots</id>
+      <username>mattrussell</username>
+      <password>hlhlhl5</password>
+    </server>
+    <server>
+      <id>sonatype-nexus-staging</id>
+      <username>mattrussell</username>
+      <password>hlhlhl5</password>
+    </server>
+
+Also GPG stuff.
+
 ## Prepare trunk
 
     export FROM=0.1.1
