@@ -1,5 +1,18 @@
 Scalariform can be used as a stand-alone command-line utility.
 
+## Installation
+
+You can download the executable JAR from here: [scalariform.jar](http://to-be-determined.com)
+
+    java -jar scalariform.jar
+
+Or you place it in your $PATH and invoke it directly:
+
+    chmod u+x scalariform.jar
+    scalariform --help
+    
+## Option summary
+
     Usage: scalariform [options] [files...]
     
     Options:
