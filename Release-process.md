@@ -45,18 +45,11 @@ Check https://github.com/softprops/posterous-sbt
 
 ## Build and upload CLI tool
 
-  one-jar
+    one-jar
 
 Then upload to:
 
   https://github.com/mdr/scalariform/downloads
-
-## Publish maven plugin
-
-    cd scalariform.maven-plugin
-    mvn deploy
-  
-Check http://nexus.scala-tools.org/content/repositories/releases/org/scalariform/scalariform-maven-plugin/0.1.1/
 
 ## Push new branch to Github
 
@@ -68,3 +61,12 @@ Check http://nexus.scala-tools.org/content/repositories/releases/org/scalariform
     scripts/update-version.sh $TO-SNAPSHOT $NEW-SNAPSHOT
     scripts/update-version.sh $TO.qualifier $NEW.qualifier
     git commit -a -m "Update versions for $NEW-SNAPSHOT"
+
+## Publish maven plugin
+
+    cd scalariform-maven-plugin
+    mvn release:clean
+    mvn release:prepare
+    mvn release:perform
+  
+Then close, release at https://oss.sonatype.org/index.html#stagingRepositories
