@@ -34,14 +34,11 @@ Check at https://oss.sonatype.org/content/groups/public/org/scalariform/
 
 Close and then release at: https://oss.sonatype.org/index.html#stagingRepositories
 
-## Publish to posterous
+## Publish to implicit.ly 
 
-    > project scalariform
-    > posterous:preview
-    > posterous:check
-    > posterous:publish
-
-Check https://github.com/softprops/posterous-sbt
+    cd scalariform
+    herald
+    herald --publish
 
 ## Build and upload CLI tool
 
