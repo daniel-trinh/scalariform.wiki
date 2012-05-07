@@ -3,3 +3,4 @@
 * [[Library]]
 * [[Formatter preferences]]
 * [[Development]]
+* [[Maven plugin]]
