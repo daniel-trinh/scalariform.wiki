@@ -2,7 +2,7 @@ Scalariform can be used as a stand-alone command-line utility.
 
 ## Installation
 
-You can download the executable JAR from here: [scalariform.jar](http://to-be-determined.com)
+You can download the executable JAR from here: [scalariform.jar](https://github.com/downloads/mdr/scalariform/scalariform.jar)
 
     java -jar scalariform.jar
 
