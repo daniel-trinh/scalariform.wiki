@@ -1,4 +1,17 @@
-# Release process script
+## Prepare machine (one-time)
+
+Edit ~/.posterous:
+
+    email = MattRussellUK@gmail.com
+    password = XXXXXXXXX
+
+Edit ~/.sbt/sonatype.sbt:
+
+    credentials += Credentials("Sonatype Nexus Repository Manager",
+                               "oss.sonatype.org",
+                               "mattrussell",
+                               "XXXXXXXX")
+
 ## Prepare trunk
 
     export FROM=0.1.1
