@@ -1,4 +1,4 @@
 * [[Home]] - Overview of Scalariform
-* [[Command line tool]]
+* [[Command-line tool]]
 * [[Formatter preferences]]
 * [[Development]]
