@@ -36,8 +36,9 @@ Also GPG stuff.
 
 * Add date to CHANGELOG.
 * Create `scalariform/notes/$TO.markdown`, check at http://www.ctrlshift.net/project/markdowneditor/
-* Check tests locally; also check Maven plugin compiles
-* Any new build versions to add to sbt
+* Check tests locally.
+* Do a deploy-local against Scala 2.9.2 and then check that the Maven plugin compiles
+* See if there any new Scala build versions to add
 
 ## Branch
 
