@@ -37,7 +37,7 @@ Also GPG stuff.
 * Add date to CHANGELOG.
 * Create `scalariform/notes/$TO.markdown`, check at http://www.ctrlshift.net/project/markdowneditor/
 * Check tests locally.
-* Do a deploy-local against Scala 2.9.2 and then check that the Maven plugin compiles
+* Do a deploy-local against Scala 2.9.2 and then check that the Maven plugin compiles (change the version in plugin pom.xml)
 * See if there any new Scala build versions to add
 
 ## Branch
@@ -90,7 +90,7 @@ Then upload to:
 
 ## Publish maven plugin
 
-Update to use latest version of Scalariform. Then,
+Update to use latest version of Scalariform (may have to wait for it to sync up to Maven central). Then,
 
     cd scalariform-maven-plugin
     mvn release:clean
