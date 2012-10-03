@@ -59,15 +59,15 @@ Also GPG stuff.
     > project scalariform
     > +publish
 
-Check at https://oss.sonatype.org/content/groups/public/org/scalariform/
+Close and then release at: https://oss.sonatype.org/index.html#stagingRepositories (username = mattrussell)
 
-Close and then release at: https://oss.sonatype.org/index.html#stagingRepositories
+Check at https://oss.sonatype.org/content/groups/public/org/scalariform/
 
 ## Publish to implicit.ly 
 
     cd scalariform
     herald
-    herald --publish
+(Click on publish link after preview. username = MattRussellUK)
 
 ## Build and upload CLI tool
 
