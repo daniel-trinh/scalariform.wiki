@@ -67,6 +67,8 @@ Check at https://oss.sonatype.org/content/groups/public/org/scalariform/
 
 ## Publish to implicit.ly 
 
+https://github.com/n8han/herald
+
     cd scalariform
     herald
 (Click on publish link after preview. username = MattRussellUK)
