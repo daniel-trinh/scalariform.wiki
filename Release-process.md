@@ -1,10 +1,5 @@
 ## Prepare machine (one-time)
 
-Edit ~/.posterous:
-
-    email = MattRussellUK@gmail.com
-    password = XXXXXXXXX
-
 Edit ~/.sbt/sonatype.sbt:
 
     credentials += Credentials("Sonatype Nexus Repository Manager",
@@ -13,19 +8,26 @@ Edit ~/.sbt/sonatype.sbt:
                                "XXXXXXXX")
 
 Edit ~/.m2/settings.xml:
+    <settings>
+      <servers>
+        <server>
+          <id>sonatype-nexus-snapshots</id>
+          <username>mattrussell</username>
+          <password>XXXXXXX</password>
+        </server>
+        <server>
+          <id>sonatype-nexus-staging</id>
+          <username>mattrussell</username>
+          <password>XXXXXXXXX</password>
+        </server>
+      </servers>
+    </settings>
 
-    <server>
-      <id>sonatype-nexus-snapshots</id>
-      <username>mattrussell</username>
-      <password>XXXXXXX</password>
-    </server>
-    <server>
-      <id>sonatype-nexus-staging</id>
-      <username>mattrussell</username>
-      <password>XXXXXXXXX</password>
-    </server>
+Also create a GPG key and upload it:
 
-Also GPG stuff.
+    gpg gen-key
+    gpg --list-keys
+    gpg --keyserver hkp://keyserver.ubuntu.com --send-keys 8412D1BB
 
 ## Prepare trunk
 
