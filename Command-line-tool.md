@@ -6,11 +6,6 @@ You can download the executable JAR from here: [scalariform.jar 0.1.4](https://s
 
     java -jar scalariform.jar
 
-Or you place it in your $PATH and invoke it directly:
-
-    chmod u+x scalariform.jar
-    scalariform --help
-
 ## Examples
 
 Format a single file in place:
