@@ -4,7 +4,15 @@ Scalariform can be used as a stand-alone command-line utility.
 
 You can download the executable JAR from here: [scalariform.jar 0.1.4](https://s3.amazonaws.com/scalariform/scalariform.jar)
 
-    java -jar scalariform.jar
+### Unix
+
+Place scalariform.jar in a directory in your `$PATH`. For example,` ~/bin/`. Create a script called `scalariform` containing:
+
+    java -jar `dirname $0`/scalariform.jar "$@"
+
+Then make it executable:
+
+    chmod u+x ~/bin/scalariform.jar
 
 ## Examples
 
