@@ -2,4 +2,4 @@ Scalariform includes a Swing tool for development. It lets you browse the Scalar
 
     $ sbt ';project misc;run'
     
-
+![Scalariform Swing GUI](http://i1138.photobucket.com/albums/n525/MattRussellUK/scalariform-swing-gui.png?t=1367322338)
