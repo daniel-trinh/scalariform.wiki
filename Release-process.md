@@ -59,7 +59,7 @@ Also create a GPG key and upload it:
     sbt
     > +test    
     > project scalariform
-    > +publish
+    > +publish-signed
 
 Close and then release at: https://oss.sonatype.org/index.html#stagingRepositories (username = mattrussell)
 
