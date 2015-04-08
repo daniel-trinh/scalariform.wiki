@@ -65,21 +65,13 @@ Close and then release at: https://oss.sonatype.org/index.html#stagingRepositori
 
 Check at https://oss.sonatype.org/content/groups/public/org/scalariform/
 
-## Publish to implicit.ly 
-
-https://github.com/n8han/herald
-
-    cd scalariform
-    herald
-(Click on publish link after preview. username = MattRussellUK)
-
 ## Build and upload CLI tool
 
-    one-jar
+    sbt "project cli" "assembly"
 
 Then upload to:
 
-  https://github.com/mdr/scalariform/downloads
+  https://github.com/daniel-trinh/scalariform/downloads
 
 ## Push new branch to Github
 
@@ -92,13 +84,4 @@ Then upload to:
     scripts/update-version.sh $TO.qualifier $NEW.qualifier
     git commit -a -m "Update versions for $NEW-SNAPSHOT"
 
-## Publish maven plugin
-
-Update to use latest version of Scalariform (may have to wait for it to sync up to Maven central). Then,
-
-    cd scalariform-maven-plugin
-    mvn release:clean
-    mvn release:prepare
-    mvn release:perform
-  
 Then close, release at https://oss.sonatype.org/index.html#stagingRepositories
